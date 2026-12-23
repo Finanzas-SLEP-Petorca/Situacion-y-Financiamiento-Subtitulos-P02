@@ -11,4 +11,5 @@ export const ALLOWED_EMAILS = [
   "wilson.rojasabarca@gmail.com",
   "javier.ilabaca@sleppetorca.gob.cl",
   "nicolas.campos@sleppetorca.gob.cl",
+  "barbara.urzua@sleppetorca.gob.cl",
 ];

@@ -11,6 +11,7 @@ export const TEAM_NAMES = {
   "catalina.brito@sleppetorca.gob.cl": "Catalina Brito",
   "javier.ilabaca@sleppetorca.gob.cl": "Javier Ilabaca Barraza",
   "nicolas.campos@sleppetorca.gob.cl": "Nicolás Campos",
+  "barbara.urzua@sleppetorca.gob.cl": "Barbara Urzua",
 };
 
 export function displayName(email) {
